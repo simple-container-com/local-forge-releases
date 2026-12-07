@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "channel": "beta",
+  "version": "0.1.0-beta.1",
+  "notes": "Desktop: declare macOS 13, and stop promising a WebView2 installer (#1059)\n\nTwo claims the shipping artefacts could not back.\n\nLSMinimumSystemVersion said 12.0, but go.mod pins go 1.27.3 and Go 1.27\ndropped macOS 12 — so a binary this toolchain produces cannot be relied\non to run on Monterey whatever the plist says. Declaring 12.0 bought\nnothing and cost a Monterey user a launch failure instead of the\n\"requires macOS 13\" the Finder would have shown them. Supporting\nMonterey for real means pinning the toolchain back to 1.26 and\nChrome-for-Testing to 150; that is a project decision, not a plist\nstring. Both bundlers move together (the Go cross-builder and\nmacos/bundle.sh), which TestBundleMatchesShellScript pins — verified by\nreverting the script alone and watching it fail.\n\nThe README told Windows 10 users to run a bundled\nMicrosoftEdgeWebView2RuntimeInstallerX64.exe. Nothing in\ndesktop-build.yml fetches that file, so there was no such bundle; the\nreal answer is Microsoft's Evergreen runtime, which is what\ndist.simple-forge.com now says too.\n\nCo-authored-by: Claude Opus 5 \u003cnoreply@anthropic.com\u003e",
+  "publishedAt": "2026-12-07T23:29:12Z",
+  "releaseUrl": "https://github.com/simple-container-com/local-forge-releases/releases/tag/v0.1.0-beta.1",
+  "assets": {
+    "darwin-amd64": {
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.1/local-forge-darwin-amd64.app.zip",
+      "filename": "local-forge-darwin-amd64.app.zip",
+      "size": 107409840,
+      "sha256": "45999da1af1c7dd57c3dc2e87264575993ee8c256faeb71ff607c896363ebde9",
+      "signature": "/SjQH1hWpp9qeX+D0bbD1m5yQsqMM6Uz2fRoax7YoXXc+g3Ic0aCcKievcNmqNUXvfhj0om4LnBS/0iKZWW9CQ=="
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.1/local-forge-darwin-arm64.app.zip",
+      "filename": "local-forge-darwin-arm64.app.zip",
+      "size": 104492096,
+      "sha256": "c7f41d5b4fc753861595d740bf10b2907e40befe4f6ee7ae7df9db6990950ea6",
+      "signature": "uVf0BWKctPuz4NliJOm7WLIacq6J7wBTCefAiX8SuNaA7sUB1D944gt02GAfpgJIP6W3AyN5jO2eZ7jt6BQLBg=="
+    },
+    "linux-amd64": {
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.1/local-forge-linux-amd64.tar.gz",
+      "filename": "local-forge-linux-amd64.tar.gz",
+      "size": 97233860,
+      "sha256": "0f6415f22991113efd272a38f5dbe8020c48c7403e026d82ff2b9e8bd1fa6295",
+      "signature": "VIZFuC5us2YvO/odqr4IceKvfj1RZJfhqPyH2Set/B+U3eWCj6MKgV1jpOSkisCCP/Wrm11wE+hxk4t/HXthAA=="
+    },
+    "windows-amd64": {
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.1/local-forge-windows-amd64.tar.gz",
+      "filename": "local-forge-windows-amd64.tar.gz",
+      "size": 102229152,
+      "sha256": "a79cccbfdfd7e5960a86fe82eb85823b526e1b31979e3fa092d37df488c51a06",
+      "signature": "i97Jpk7jctbGPtvrUTt/j8D6HSMwHSopaSHFznL9Fq+JoDAcyxS5EFIm186VqoGPCOCJw2UedYlMgHASkIROCQ=="
+    }
+  }
+}
