@@ -1,38 +1,38 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "0.1.0-beta.1",
-  "notes": "Desktop: declare macOS 13, and stop promising a WebView2 installer (#1059)\n\nTwo claims the shipping artefacts could not back.\n\nLSMinimumSystemVersion said 12.0, but go.mod pins go 1.27.3 and Go 1.27\ndropped macOS 12 — so a binary this toolchain produces cannot be relied\non to run on Monterey whatever the plist says. Declaring 12.0 bought\nnothing and cost a Monterey user a launch failure instead of the\n\"requires macOS 13\" the Finder would have shown them. Supporting\nMonterey for real means pinning the toolchain back to 1.26 and\nChrome-for-Testing to 150; that is a project decision, not a plist\nstring. Both bundlers move together (the Go cross-builder and\nmacos/bundle.sh), which TestBundleMatchesShellScript pins — verified by\nreverting the script alone and watching it fail.\n\nThe README told Windows 10 users to run a bundled\nMicrosoftEdgeWebView2RuntimeInstallerX64.exe. Nothing in\ndesktop-build.yml fetches that file, so there was no such bundle; the\nreal answer is Microsoft's Evergreen runtime, which is what\ndist.simple-forge.com now says too.\n\nCo-authored-by: Claude Opus 5 \u003cnoreply@anthropic.com\u003e",
-  "publishedAt": "2026-12-07T23:29:12Z",
-  "releaseUrl": "https://github.com/simple-container-com/local-forge-releases/releases/tag/v0.1.0-beta.1",
+  "version": "0.1.0-beta.2",
+  "notes": "Second beta of the Local Forge desktop app.\n\nOne binary runs the whole conductor stack in-process — embedded FerretDB,\nconductor HTTP, aigateway and sessions — and opens a native webview onto its\nown listener. No separate server to start, no sidecar process to babysit.\n\n## Install\n\nDownload the archive for your platform below, unpack it, and run\n`local-forge-desktop` from inside the unpacked folder.\n\n| Platform | Archive |\n|---|---|\n| macOS (Apple Silicon) | `local-forge-darwin-arm64.zip` |\n| macOS (Intel) | `local-forge-darwin-amd64.zip` |\n| Windows (x64) | `local-forge-windows-amd64.zip` |\n| Linux (x64) | `local-forge-linux-amd64.zip` |\n\nLinux needs GTK 4 and WebKitGTK 6.0 (`libgtk-4-1`, `libwebkitgtk-6.0-4` on\nUbuntu 24.04). macOS 13 or newer.\n\nIf you are already running 0.1.0-beta.1, you do not need any of the above —\nSettings → Updates will offer this build and swap it in place.\n\n## Changed since 0.1.0-beta.1\n\n- Release notes now come from the release tag instead of whatever commit\n  happened to be last. beta.1 shipped a commit message about\n  LSMinimumSystemVersion as its \"what's new\", in the release body and signed\n  into the update feed both. The cause was `actions/checkout` force-writing the\n  triggering commit over the tag's own ref, so reading the \"tag message\" quietly\n  returned the commit message; the publish step now re-fetches the tag object\n  itself, and refuses to run at all unless what it gets is annotated. If you are\n  reading this, it worked.\n\nNo application code changed between beta.1 and beta.2. The binaries differ only\nby the version they are stamped with.\n\n## Features\n\n- Native menus, tray icon, and window state that survives a restart\n- Self-update over a signed manifest feed, on the `beta` channel. The app\n  checks `channels/beta.json` in this repo, verifies the Ed25519 signature on\n  the payload before swapping anything, and only restarts when you click.\n- Switch to the `stable` channel in Settings → Updates once a stable release\n  exists. It does not yet.\n\n## Known gaps\n\n- **The binaries are not OS-signed.** macOS Gatekeeper and Windows SmartScreen\n  will both object; on macOS you will need to allow the app in System Settings\n  → Privacy \u0026 Security the first time. Apple notarization and Windows\n  Authenticode are the next milestone.\n- **Windows and Intel-macOS are cross-compiled and lightly exercised.** They\n  build and start, but they have had far less real-hardware testing than the\n  Linux and Apple-Silicon rows. Please file what you hit.\n- Being a beta, update payloads for this channel may move fast.",
+  "publishedAt": "2026-12-08T00:32:57Z",
+  "releaseUrl": "https://github.com/simple-container-com/local-forge-releases/releases/tag/v0.1.0-beta.2",
   "assets": {
     "darwin-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.1/local-forge-darwin-amd64.app.zip",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.2/local-forge-darwin-amd64.app.zip",
       "filename": "local-forge-darwin-amd64.app.zip",
-      "size": 107409840,
-      "sha256": "45999da1af1c7dd57c3dc2e87264575993ee8c256faeb71ff607c896363ebde9",
-      "signature": "/SjQH1hWpp9qeX+D0bbD1m5yQsqMM6Uz2fRoax7YoXXc+g3Ic0aCcKievcNmqNUXvfhj0om4LnBS/0iKZWW9CQ=="
+      "size": 107409703,
+      "sha256": "2dbd065b83ceb85d9d4791f63b04813098f54e10fd4b681b005ff3918985c596",
+      "signature": "YJ930BL3eT6R2gPvxdq5Rq3nApJHzsCC2lQCXC/cEFvEX+pn0SL+XHkXcY66IuW4rASNlywVZHmSByLXI7uIAg=="
     },
     "darwin-arm64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.1/local-forge-darwin-arm64.app.zip",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.2/local-forge-darwin-arm64.app.zip",
       "filename": "local-forge-darwin-arm64.app.zip",
-      "size": 104492096,
-      "sha256": "c7f41d5b4fc753861595d740bf10b2907e40befe4f6ee7ae7df9db6990950ea6",
-      "signature": "uVf0BWKctPuz4NliJOm7WLIacq6J7wBTCefAiX8SuNaA7sUB1D944gt02GAfpgJIP6W3AyN5jO2eZ7jt6BQLBg=="
+      "size": 104492128,
+      "sha256": "88d2a143c8c88507dab00617e9e29f1b56e1fa7690332685201aa1c4d21fe599",
+      "signature": "5BqyHf7GVJYQK+evNCKvI2XgmxGh147I1Dvpe0NOMIhRhGOcQBUjHA1ghYhYv2/KOR5m8GzQIedqFRBLipIuBQ=="
     },
     "linux-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.1/local-forge-linux-amd64.tar.gz",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.2/local-forge-linux-amd64.tar.gz",
       "filename": "local-forge-linux-amd64.tar.gz",
-      "size": 97233860,
-      "sha256": "0f6415f22991113efd272a38f5dbe8020c48c7403e026d82ff2b9e8bd1fa6295",
-      "signature": "VIZFuC5us2YvO/odqr4IceKvfj1RZJfhqPyH2Set/B+U3eWCj6MKgV1jpOSkisCCP/Wrm11wE+hxk4t/HXthAA=="
+      "size": 97233741,
+      "sha256": "4d7bf64ba6f5808b0522e25910778d1018e54e3c3a0b66497f3b1771a651130d",
+      "signature": "3/jm/vsL7pW7DRkyo5/iZXZf/sX45+OTjqfJgFFd3L00+dG34vFkJSnRQzXsGXXjrglYfss+NELhQwU4wzcRCg=="
     },
     "windows-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.1/local-forge-windows-amd64.tar.gz",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.2/local-forge-windows-amd64.tar.gz",
       "filename": "local-forge-windows-amd64.tar.gz",
-      "size": 102229152,
-      "sha256": "a79cccbfdfd7e5960a86fe82eb85823b526e1b31979e3fa092d37df488c51a06",
-      "signature": "i97Jpk7jctbGPtvrUTt/j8D6HSMwHSopaSHFznL9Fq+JoDAcyxS5EFIm186VqoGPCOCJw2UedYlMgHASkIROCQ=="
+      "size": 102229162,
+      "sha256": "bb2fbec0bfa6d7afc5c1c81708d15e6b7d510096b4cd8ede03d4117a8771fa96",
+      "signature": "ZRbqVkh++63/NIqWvwVFNR9LUA+6wMb/QRVnZebtF+ftSYxue3YbqL/UhRqQEtoCcoVi+jr3cjazcMzD/IJKBg=="
     }
   }
 }
