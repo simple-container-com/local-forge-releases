@@ -1,38 +1,38 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "0.1.0-beta.3",
-  "notes": "Local Forge desktop v0.1.0-beta.3\n-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAARcAAAAHc3NoLXJzYQAAAAMBAAEAAAEBALro+eTWNgKaPpEOx+txpH\nQeKxEPYwMxANX/EEULSMsQzpFe0p6mYsqplWyle8JFr+ASQTftlA3+hjvOY88PTBtD7Wcw\nK8Otd9UrO0NKLZIdRXgex0f0gDDmYxe2xWe7SQ/kN73qjwkPLcGrS8RxAGeZ+fa3b9O1j3\nDcNTRmz/M1r96E91nXQlvffhsqKoru7hIHGO120m48wZdSbImQXFtTR72aMuH8CLw/gUSr\nhypoNjm3//yXq623NqOwVF1Ik1eESQTlCjEHJhIAxYj/NJlyrjOXiOmr1d+1hfM0S6lWdc\nWXXs1rOVVAwEb2N1VLKrS1QTAGduRpwfvSUxccLWUAAAADZ2l0AAAAAAAAAAZzaGE1MTIA\nAAEUAAAADHJzYS1zaGEyLTUxMgAAAQC6j2aSYdQqr2ba6kC8Jb5ecXBD0MTuAjl51Qh5OW\npO0MSk65652xBhrMzEbNhloKK0cXQlcnsl5jz4IwaGhGmU3A9AbzXmKuuKj9reWKooU/yE\ngc0TS9wg+5RvntkMFHZaQdeYVYEzvMo5gXj2CIxS6VEEj8vd7clGKlJpc9jIVO+Ryk1XWW\ngnAgtWieXoJB0O+Ut1fDYXWutqpK3cYQbOzeDIJqI9fwsOfnDLUlkgYO3I5uxHFuUPuOhZ\nnH3xOV4p0AGeuex6hWTvAfkNhG+ZGD3DGZCTZJTromrmOo9y2xwh3nfYJIXr1NgQfLuVVj\nimsvPWRHyTdOCMpv+0Ubxa\n-----END SSH SIGNATURE-----",
-  "publishedAt": "2026-12-09T09:06:15Z",
-  "releaseUrl": "https://github.com/simple-container-com/local-forge-releases/releases/tag/v0.1.0-beta.3",
+  "version": "0.1.0-beta.4",
+  "notes": "Local Forge desktop v0.1.0-beta.4\n-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAARcAAAAHc3NoLXJzYQAAAAMBAAEAAAEBALro+eTWNgKaPpEOx+txpH\nQeKxEPYwMxANX/EEULSMsQzpFe0p6mYsqplWyle8JFr+ASQTftlA3+hjvOY88PTBtD7Wcw\nK8Otd9UrO0NKLZIdRXgex0f0gDDmYxe2xWe7SQ/kN73qjwkPLcGrS8RxAGeZ+fa3b9O1j3\nDcNTRmz/M1r96E91nXQlvffhsqKoru7hIHGO120m48wZdSbImQXFtTR72aMuH8CLw/gUSr\nhypoNjm3//yXq623NqOwVF1Ik1eESQTlCjEHJhIAxYj/NJlyrjOXiOmr1d+1hfM0S6lWdc\nWXXs1rOVVAwEb2N1VLKrS1QTAGduRpwfvSUxccLWUAAAADZ2l0AAAAAAAAAAZzaGE1MTIA\nAAEUAAAADHJzYS1zaGEyLTUxMgAAAQCNCc1ncGQsU0H6oUY9p5wB0WX03H5VgEGQsLdqA+\nk+NmQXo2By6c3pxnwzC3KOCRYfG26OgRU8w207B4foFKsuJEnZItRuNWoTe/rNu7xrfCad\noDPfoyUFGkhfjtgDYt/8+vFd3tO3B8To/uA6lIu6FNvS0TmuoH3N3B9v1Ppdw39oI/Wb8M\nvkQYDDTt/rUa5KCP9u+wFcywuaMqpffCpd7fpp5qK3l9RNaMJCtTWdmb/a940pMggY1+sd\n9tlnIwVqTNL6oKwCIk4CbMIKOrwMQjJg88ZX3fThcSIMeg7ABNBjPKSTmoEm9QtpKuWH10\nNjRSQftU057+28u2XP9CNl\n-----END SSH SIGNATURE-----",
+  "publishedAt": "2026-12-11T12:00:08Z",
+  "releaseUrl": "https://github.com/simple-container-com/local-forge-releases/releases/tag/v0.1.0-beta.4",
   "assets": {
     "darwin-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.3/local-forge-darwin-amd64.app.zip",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.4/local-forge-darwin-amd64.app.zip",
       "filename": "local-forge-darwin-amd64.app.zip",
-      "size": 109821886,
-      "sha256": "a2954d1c5dbd0673f143f84c4af59730ddb5c2a8f7c36a24d524181506c05e6a",
-      "signature": "zZzi/0sg+Ne+drMaWhL0UECojo5Qg5Ez8NKCK7HQ6zCO+BlOp8oVK32MSIKvyyIoEqRo/SN5KV1444mRt97ABg=="
+      "size": 110447133,
+      "sha256": "76583d0f02a5eaf7316d78dbf7fa801477e3ee145c3b9e2f53d683db986a2c4e",
+      "signature": "lsXpj4W7sKJM2iGWnb1MMX9gZTVr4Vq0oXE7PC3sOhtmu5opFtsbR43C6/Dsm/ANELoDeP9BxLRbfboEijaDBA=="
     },
     "darwin-arm64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.3/local-forge-darwin-arm64.app.zip",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.4/local-forge-darwin-arm64.app.zip",
       "filename": "local-forge-darwin-arm64.app.zip",
-      "size": 105042119,
-      "sha256": "3671b5d9985d3fe5578d8c44a6139555b15d2534acbbebdbb9bd8eba8a42e2ea",
-      "signature": "SY/XcjPmXUd7qbYbpWLMRL37z4HEujFpyytblqAiHIhKvEfwM4Ps0YW//7e1qHXarq5AVxOIFTnck2p879mMAQ=="
+      "size": 108766250,
+      "sha256": "f3a38d941c42ca02523af65b1e5d6bb288dfc00c0f0bc6307aff65da67621743",
+      "signature": "TiGCJAas56wG8bbCr8VgG6Bn2/8MFW+Pmi6iaMDmKg/rrMzi1O1wKIyAtuxqvOR6YnkF6tznE8QO2FQRak2hCw=="
     },
     "linux-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.3/local-forge-linux-amd64.tar.gz",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.4/local-forge-linux-amd64.tar.gz",
       "filename": "local-forge-linux-amd64.tar.gz",
-      "size": 97721804,
-      "sha256": "9cb530fbbde2cf5564ff71ce6ba79d74c5e41192178ceba3d9f1c985cb959941",
-      "signature": "aRQWmTsxgVmQy/Zc6CrRl37CFvf2BByveN3OzrEABNqtzLXogcTw9trXgH1U0IGnyym3f3XhCd0hbTb8WpKkDw=="
+      "size": 101414741,
+      "sha256": "a65955b3afac7234927df7de3d6b4c2f422f84ef930fe1f59efcc11994c9d5f3",
+      "signature": "RDy/vQ4TOUkvKZrkAZN9UhiqnrR7pI19Z6JhsigtviJc2wEBKCItPeEHWpTLGNPi1qsn0QSiSGj6fL7DkApTBQ=="
     },
     "windows-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.3/local-forge-windows-amd64.tar.gz",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.4/local-forge-windows-amd64.tar.gz",
       "filename": "local-forge-windows-amd64.tar.gz",
-      "size": 102734295,
-      "sha256": "07c71ccf3d703d4a32d81aca5911da934fcd44941808d51c7aa278a626af4d2b",
-      "signature": "Hqwl3qSnnDivejtyFaxo1j/+FswcpDzjBAPR8QMv2Usigl1tDjUdxjJeAyzcWTWr9AQT/4/lc0MThyJqns89DA=="
+      "size": 103321241,
+      "sha256": "295d20e17467a1d773fea9c1b3e7385810d48e8a1bb46f5af3b0eecb34e4b4d5",
+      "signature": "pu5SxhnTuVPRMNBwhmgTjMwG50c4tIjflIRuWms2xxH4/YmzVbn820fcZm+oC+bsw1Lw8U9CjX09FAS01gWgCg=="
     }
   }
 }
