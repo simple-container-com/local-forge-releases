@@ -1,38 +1,38 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "0.1.0-beta.9",
-  "notes": "Local Forge desktop v0.1.0-beta.9\n\n- A chat can hand a task to another coding agent (Codex, Antigravity, OpenCode) with ask_engine and read its answer back: a review, a second opinion, or a change in the same project\n- Codex is a chat engine, through codex-acp on your existing Codex login\n- Delegated tasks are no longer cut off after a minute; they may take up to 20 minutes\n- The Machine page lists each coding CLI once, remembers your sign-ins and shows the saved default model\n- Forge Connect: pair another device from Settings and use Local Forge through it (early preview)",
-  "publishedAt": "2026-12-28T12:41:43Z",
-  "releaseUrl": "https://github.com/simple-container-com/local-forge-releases/releases/tag/v0.1.0-beta.9",
+  "version": "0.1.0-beta.10",
+  "notes": "Local Forge desktop v0.1.0-beta.10\n\n- A stalled orchestrated run now says why it stopped, and Re-plan retries it instead of failing with a hidden error\n- A step whose reply lacks a \"Summary:\" line no longer fails; its first line is used as the summary\n- Plan steps asked from a chat finish within 10 minutes, and show what they are doing live on the run page and on the chat's plan card\n- Parallel steps stay side by side on one row of the plan graph\n- The desk microphone says when Voice Studio is not running, offers Switch engine, and flags a voice the chosen speech engine does not have\n- Cloud providers' voice capabilities (for example ElevenLabs transcription) can be switched on in the cloud and used by the desk microphone; this computer's copies of cloud providers stay up to date\n- The claude CLI never runs on an OpenAI or Gemini model\n- The run inspector opens in its own column",
+  "publishedAt": "2026-12-28T22:30:01Z",
+  "releaseUrl": "https://github.com/simple-container-com/local-forge-releases/releases/tag/v0.1.0-beta.10",
   "assets": {
     "darwin-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.9/local-forge-darwin-amd64.app.zip",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.10/local-forge-darwin-amd64.app.zip",
       "filename": "local-forge-darwin-amd64.app.zip",
-      "size": 113570321,
-      "sha256": "1c28229417b245727a4dd04e620fade66b463fa655e73042a7fe41b5fcc88357",
-      "signature": "+SM7YCHrJKFdwKFNoxDMi1jetiYaYKBG9X09GdBYNPhIqnf2fI7mTebF/Tsk1E2o1MQKVz4+09LE8nZ8Oy2WAw=="
+      "size": 113700420,
+      "sha256": "bf1e689a7b6320d17cd783af37101bc5f1a31002a378d530b083951cedc447e7",
+      "signature": "UVY2wJbH/2y1++ntHbjrexObyY+FSp3hZo62RpAMExgJEldcTNVtluszpH5LPqOlIcO9YCBJ/8bAWmnMTuGpBA=="
     },
     "darwin-arm64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.9/local-forge-darwin-arm64.app.zip",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.10/local-forge-darwin-arm64.app.zip",
       "filename": "local-forge-darwin-arm64.app.zip",
-      "size": 111930548,
-      "sha256": "28260a24b4d1acd6b5e2784f53550d0ccb235509556ffe1f0bcdbf08a9bb3f4d",
-      "signature": "v57yflnSuoTnkulnFwTdBJBnaStgpDQL/rU4S7hpgTz8EdojdBCIkuTSuy1cY3t/ZhtAFK1z/dBf0NPOfk7WBw=="
+      "size": 112088998,
+      "sha256": "122724f939ff7501eca9b6168e732dae9bf5131a6d33df30e84351b7f93cd2dc",
+      "signature": "6HQd97JKnDziJC+sF/ziXw5P3suNtvR+PPzOwpJq72wzYC4fbL1jmwoxNG9igczuUQuvf7W4BQaRyfXpObnxBA=="
     },
     "linux-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.9/local-forge-linux-amd64.tar.gz",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.10/local-forge-linux-amd64.tar.gz",
       "filename": "local-forge-linux-amd64.tar.gz",
-      "size": 104184364,
-      "sha256": "5518af566ed630c318e6d1d53cdc894b9ed456f0d0a8fde6f17a3303cd2c7244",
-      "signature": "WphM+7p3iBtsGHGUmJgytY41g/5tfEsb7omFoCm5V5DgCK30gm1bUOFKoiC/HO7igvwc4N5mRkaiuiguJHmxAg=="
+      "size": 104310440,
+      "sha256": "e7eb131e2d9c737f69621419d7c85a4ecef048b207e2f10460561dc539af236e",
+      "signature": "gXSRll6l1e91SSJ4YkrvG3lPcv2reKLX+9zP/ecPXYPZ990sH1DeOzZmmipi+e12r/qwPyDgWPComODVcOLjAQ=="
     },
     "windows-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.9/local-forge-windows-amd64.tar.gz",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.10/local-forge-windows-amd64.tar.gz",
       "filename": "local-forge-windows-amd64.tar.gz",
-      "size": 106298757,
-      "sha256": "6c0b960e5030a38a47c6a155d306bb4933e3599de88c3882269ea48d24a589f5",
-      "signature": "oCmy9FWWZ8ekM6C8abkO4JOfw/oN2BQF6TnnTjIaJuGj0su3rVbquk71xVCCU66uKbM/z/IVdM2HJLRdJHu1AQ=="
+      "size": 106435904,
+      "sha256": "40ad5366f762b956396ba7a7bc6093c3301a6ddf8314534b9244dd22b95c7e4c",
+      "signature": "WT4cJfR4j0HRBbCoSpw9E1JHqMEtOPNLZBnM6MrcWnKJVo4DAnAouLp1+CTO33CMTEwr1MdQggCC4akS/D0iBg=="
     }
   }
 }
