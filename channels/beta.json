@@ -1,38 +1,38 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "0.1.0-beta.7",
-  "notes": "Local Forge desktop v0.1.0-beta.7\n\n- Settings no longer crashes when no Chrome profiles are found\n- Chromium installed from snap: its profiles now show up in Settings on Linux\n- Self-hosted AI providers on localhost or your local network can be tested before saving\n- Voice Assistant: one-press setup, or ask the Control agent to set it up for you",
-  "publishedAt": "2026-12-27T20:25:04Z",
-  "releaseUrl": "https://github.com/simple-container-com/local-forge-releases/releases/tag/v0.1.0-beta.7",
+  "version": "0.1.0-beta.8",
+  "notes": "Local Forge desktop v0.1.0-beta.8\n\n- Chats reply faster, never look stuck, and show which model actually answered\n- Installs whose database upgrade got stuck now repair themselves on start\n- Forked chats stay in the chat list and the agent filter after you leave them\n- Agent cards keep the name on one line and show the model in use",
+  "publishedAt": "2026-12-28T00:36:24Z",
+  "releaseUrl": "https://github.com/simple-container-com/local-forge-releases/releases/tag/v0.1.0-beta.8",
   "assets": {
     "darwin-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.7/local-forge-darwin-amd64.app.zip",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.8/local-forge-darwin-amd64.app.zip",
       "filename": "local-forge-darwin-amd64.app.zip",
-      "size": 112886591,
-      "sha256": "cd0799fae9ad21a0f4eabbac061934c4581284ef19bc15e7c5edf1ec109f1b30",
-      "signature": "ctRhi/SOXInq4Oyz1UfH1UFaTkAmamzojZE5SeAXTKBcfwW1j/V5e9h/mPQUOhwN5EkCtFbKuZzrA7gEvjfbDA=="
+      "size": 113255315,
+      "sha256": "10e4f7c6365ce9f73b2bf1f52f20a43a2fe94696afeddbe38bb888722b25e715",
+      "signature": "1skHuHh/rIGf+q2L/dP20sEUz1nfiqibLaKNAmJGAyhkVDXV9CoJZIPOK8nm6BM1u6YHgUlWIpaac2VIzSG/CA=="
     },
     "darwin-arm64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.7/local-forge-darwin-arm64.app.zip",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.8/local-forge-darwin-arm64.app.zip",
       "filename": "local-forge-darwin-arm64.app.zip",
-      "size": 111355903,
-      "sha256": "77b67c977a48954a05c84ff0c58939f5dd66cd74c30a856b14c5661c8c4f8582",
-      "signature": "OYxIZxoxqmPKwwYuKTf6dDSNtYRIeLF6Nj+d01ZvpBzkJMNg0lWmKCiVIoq/x2gHCPwVClDSlC4/D70B7ZOxDQ=="
+      "size": 111611368,
+      "sha256": "26d292d37d942df8d2639d2880d0d243731998063803922ddc2c5cae904f34d6",
+      "signature": "X1AbOg92pZwzitBr+fy2CARE49rNATyRpyI96oBiVMA8etFOYSp1mlyE45T/2Czwlhw+/+FlCM/BkRarj6S+BQ=="
     },
     "linux-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.7/local-forge-linux-amd64.tar.gz",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.8/local-forge-linux-amd64.tar.gz",
       "filename": "local-forge-linux-amd64.tar.gz",
-      "size": 103589620,
-      "sha256": "5c73dea947cb32ee0af0016ff80345c4724a011eaf935b295ad5769c62008add",
-      "signature": "HqypWqmIAQ7joeegLa+zqTMvaP4VW4pzkNTX/BWYGiMZ7bX65MTfE1ztlHptWo1dvuFlzsaN/LKMjkRbtQd1DQ=="
+      "size": 103895520,
+      "sha256": "8814238299ea4b6989e6bbfc3a5636a01b114cecb7d62913ea417f9d00ff4d28",
+      "signature": "qs2Lik8xCknXZ5P8AdQt/6y5qMmwpL3PTZE3ZHg3NlKXm6ucQ2HnhyjEwEjTVHgOYi8e9z8Kn4RRd6LaJbKXBQ=="
     },
     "windows-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.7/local-forge-windows-amd64.tar.gz",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.8/local-forge-windows-amd64.tar.gz",
       "filename": "local-forge-windows-amd64.tar.gz",
-      "size": 105677603,
-      "sha256": "c52800d807595bdcbf5aebf6e0c4c89c9892c37f4aab397aed5c72a5c8a60b91",
-      "signature": "G+zJzGVWm49WDp2cUMkFOzI3mCGDUiYEza8Ev7klbLSybYY07mR31wddTFzi4kpzp2APs/jMV1qFfcLikFcWCQ=="
+      "size": 106000341,
+      "sha256": "0aad9418fc08ca8f293de9aa49746307353ca679953af148fdda8aef2bd67738",
+      "signature": "1BbGqL8PF8pTeFCTH7G4u1vkY58FygT434bLcv14HjJFHA3KZF+uNHbqeK/1LzNLifgmvvziWyjii1gDMPNgAw=="
     }
   }
 }
