@@ -1,38 +1,38 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "0.1.0-beta.10",
-  "notes": "Local Forge desktop v0.1.0-beta.10\n\n- A stalled orchestrated run now says why it stopped, and Re-plan retries it instead of failing with a hidden error\n- A step whose reply lacks a \"Summary:\" line no longer fails; its first line is used as the summary\n- Plan steps asked from a chat finish within 10 minutes, and show what they are doing live on the run page and on the chat's plan card\n- Parallel steps stay side by side on one row of the plan graph\n- The desk microphone says when Voice Studio is not running, offers Switch engine, and flags a voice the chosen speech engine does not have\n- Cloud providers' voice capabilities (for example ElevenLabs transcription) can be switched on in the cloud and used by the desk microphone; this computer's copies of cloud providers stay up to date\n- The claude CLI never runs on an OpenAI or Gemini model\n- The run inspector opens in its own column",
-  "publishedAt": "2026-12-28T22:30:01Z",
-  "releaseUrl": "https://github.com/simple-container-com/local-forge-releases/releases/tag/v0.1.0-beta.10",
+  "version": "0.1.0-beta.11",
+  "notes": "Local Forge desktop beta.11: loopback-only listen, per-install secrets, encrypted credentials, signed-in window, resume turn fix",
+  "publishedAt": "2026-12-29T20:16:19Z",
+  "releaseUrl": "https://github.com/simple-container-com/local-forge-releases/releases/tag/v0.1.0-beta.11",
   "assets": {
     "darwin-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.10/local-forge-darwin-amd64.app.zip",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.11/local-forge-darwin-amd64.app.zip",
       "filename": "local-forge-darwin-amd64.app.zip",
-      "size": 113700420,
-      "sha256": "bf1e689a7b6320d17cd783af37101bc5f1a31002a378d530b083951cedc447e7",
-      "signature": "UVY2wJbH/2y1++ntHbjrexObyY+FSp3hZo62RpAMExgJEldcTNVtluszpH5LPqOlIcO9YCBJ/8bAWmnMTuGpBA=="
+      "size": 113871434,
+      "sha256": "c54c37ff65ba8a85b0f25eb10913e740606bda8c1cda91fd84d4d7c832eddb98",
+      "signature": "7Msg28eW6cT9J+ouYe+ieNoByJrU/BXg9oY6+KxKh8+AEo6/gLubJxHbhhRvRuxAAMRzdHNgS+Jgk3NbjmLCBA=="
     },
     "darwin-arm64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.10/local-forge-darwin-arm64.app.zip",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.11/local-forge-darwin-arm64.app.zip",
       "filename": "local-forge-darwin-arm64.app.zip",
-      "size": 112088998,
-      "sha256": "122724f939ff7501eca9b6168e732dae9bf5131a6d33df30e84351b7f93cd2dc",
-      "signature": "6HQd97JKnDziJC+sF/ziXw5P3suNtvR+PPzOwpJq72wzYC4fbL1jmwoxNG9igczuUQuvf7W4BQaRyfXpObnxBA=="
+      "size": 112146065,
+      "sha256": "dd31b27f2706fdc3db38d6d3aaeb3487093a9f33d1f3b6664d004990e3f1a666",
+      "signature": "8++bJe5Nbdgn451FBUu+Txl4oCJ3vgYKgD+J6uy6crWfx8fhogCSs5OJxYSt2GRyYFW4PMOaLAE0ZNJJ29ttBQ=="
     },
     "linux-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.10/local-forge-linux-amd64.tar.gz",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.11/local-forge-linux-amd64.tar.gz",
       "filename": "local-forge-linux-amd64.tar.gz",
-      "size": 104310440,
-      "sha256": "e7eb131e2d9c737f69621419d7c85a4ecef048b207e2f10460561dc539af236e",
-      "signature": "gXSRll6l1e91SSJ4YkrvG3lPcv2reKLX+9zP/ecPXYPZ990sH1DeOzZmmipi+e12r/qwPyDgWPComODVcOLjAQ=="
+      "size": 104418453,
+      "sha256": "5eb87ac9eec9a2cd60921342351b30e2f0fd074d7766bda3dcaa3283b1ce748c",
+      "signature": "2qr/Z9ai1MCj5BT+IsDSicUVVRagnLoYroSBwnoZscQ44LZTb8bBtDQe7RINvtsjPsZwyxYttArkxj3mV+EdBw=="
     },
     "windows-amd64": {
-      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.10/local-forge-windows-amd64.tar.gz",
+      "url": "https://github.com/simple-container-com/local-forge-releases/releases/download/v0.1.0-beta.11/local-forge-windows-amd64.tar.gz",
       "filename": "local-forge-windows-amd64.tar.gz",
-      "size": 106435904,
-      "sha256": "40ad5366f762b956396ba7a7bc6093c3301a6ddf8314534b9244dd22b95c7e4c",
-      "signature": "WT4cJfR4j0HRBbCoSpw9E1JHqMEtOPNLZBnM6MrcWnKJVo4DAnAouLp1+CTO33CMTEwr1MdQggCC4akS/D0iBg=="
+      "size": 106551299,
+      "sha256": "49f5494e57f5304c01cdaf9e1dbca03a46bb98841072434b2f4fce6c9ceb19ad",
+      "signature": "RC66krk3+OQlXioD2fXF4JJoB2w0zAJYFbHWP73kkwMCTZO2dUgcR37qc238gNH8DMyiKFToM430+Sfs6ohDCQ=="
     }
   }
 }
