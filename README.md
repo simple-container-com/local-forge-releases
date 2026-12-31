@@ -4,10 +4,53 @@
 
 Local Forge is a desktop app for macOS, Windows & Linux. It brings Claude Code, Codex & other AI agents into one workspace.
 
-In a Forge chat, one agent can hand a task to another & bring the answer back. Use that for a quick second opinion. Or build a
-workflow that takes a GitHub issue through planning, implementation & review.
+Hand a task from one agent to another and get the answer back in the same chat. Run a workflow that takes a GitHub
+issue from plan to pull request. Give your agents memory, a schedule, a real browser and a voice.
 
-[**Download the desktop beta**](#download) · [Try a review](#try-a-review) · [Check compatibility](#which-agents-can-i-use) · [Release notes](https://github.com/simple-container-com/local-forge-releases/releases)
+[**Download the desktop beta**](#download) · [What is Local Forge?](#what-is-local-forge) · [Try a review](#try-a-review) · [Check compatibility](#which-agents-can-i-use) · [Release notes](https://github.com/simple-container-com/local-forge-releases/releases)
+
+## What is Local Forge?
+
+If you keep Claude Code in one terminal and Codex in another, you probably copy plans between them, re-explain the same
+rules every session and can't always tell which agent is working on what. Local Forge puts all of them in one desktop app,
+along with the workflow engine, the model gateway & the memory they share. All of it runs on your own computer.
+
+### Every agent in one place
+
+- **Pick an engine for each chat.** Use Forge's own agent loop or a coding CLI installed on this computer: Claude Code, Codex,
+  Antigravity, OpenCode, GitHub Copilot or Qwen Code. Forge finds the tools you already have and can install the rest.
+- **Agents hand work to each other.** One agent asks another for a review or a second attempt through `ask_engine`, and the
+  answer comes back into the same chat. Each request shows up as a card with its engine, model, steps & answer.
+- **See what is happening.** A running turn shows its current step: thinking, writing a file, running a tool or waiting for the
+  model. **Workbench** shows who is working and what needs you.
+- **Fork from here**, **Edit & resend** & **Retry** let you try another approach without losing the thread.
+
+### Agents that remember
+
+- **Agents** have a role, instructions, the skills they may use & their own schedule.
+- **Memory** keeps what your agents learned in earlier chats, so you stop repeating yourself.
+- **Schedules** start runs and check-ins on their own, for example a report every Monday.
+
+### From issue to pull request
+
+- **Workflows** describe how a task moves from one agent to the next: plan, implement, review.
+- A run asks you to approve the plan first. **Re-plan without changes** revises the plan without touching any code.
+- You choose which repositories agents may change in **GitHub**, and you follow each run in **Runs**.
+
+### One gateway for all your models
+
+- Add model providers once in **Models**. Forge also finds sign-ins already on this computer.
+- Every chat & engine goes through the same local gateway. When a provider fails, the next one takes over.
+- Claude Code's requests go through the gateway too, so its usage is counted like the rest.
+
+### Beyond chats
+
+- **Browser**: agents browse in real Chrome, using only the Chrome profiles you allow in each workspace.
+- **Voice & calls**: give an agent speech-to-text & text-to-speech (Voice Studio, Whisper or any OpenAI-compatible service).
+  Use its **Meet** tab to bring it into a call.
+- **Reader**: follow RSS, Medium, Habr, Telegram & Mattermost channels while agents work. Ask an agent about an article, or
+  teach what you read to your agents.
+- **Team Chat**: a shared chat with your organization.
 
 ## Would you ship this checkout?
 
